@@ -1,0 +1,38 @@
+body {
+    text-align: center;
+    background-color: darkgrey;
+    margin: 0;
+    padding: 20px;
+font-family: "Oswald", sans-serif;  
+}
+.bakery{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: darkgray;
+    
+
+}
+.bakery img {
+    border: 2px solid black ;
+    border-radius: 50%;
+
+
+}
+.bakery h2{
+    margin-top: 0;
+}
+.address {
+    width: 50%;
+    
+ padding: 20px;   margin-bottom: 50px;
+ display: flex;
+ justify-content: center;
+ flex-direction: column;
+ margin-left:400px;
+ border: none;
+ border-radius: 10px;
+ background-color: coral;
+ box-shadow: 0 6px 10px black;
+}
